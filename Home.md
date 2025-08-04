@@ -63,9 +63,12 @@ wget --delete-after https://yourdomain.com/wp-cron.php?doing_wp_cron >/dev/null 
 
 ---
 
-
 ## Credits
 
-| Library | Link |
-|---------|------|
-| jquery.repeater | [https://github.com/DubFriend/jquery.repeater](https://github.com/DubFriend/jquery.repeater) |
+| Library            | Link                                               |
+|--------------------|---------------------------------------------------|
+| jquery.repeater    | [https://github.com/DubFriend/jquery.repeater](https://github.com/DubFriend/jquery.repeater) |
+| jqueryUI.sortable  | [https://jqueryui.com/sortable/](https://jqueryui.com/sortable/) |
+| jquery.confirm     | [https://craftpip.github.io/jquery-confirm/](https://craftpip.github.io/jquery-confirm/) |
+| select2.js         | [https://select2.org/](https://select2.org/)      |
+| datatables.js      | [https://datatables.net/](https://datatables.net/) |
